@@ -1,7 +1,7 @@
 # Compilador Fluxo
 
 Compilador da linguagem Fluxo, feito para a disciplina de Compiladores (UFPI). A especificação
-da linguagem está no PDF da etapa 1.
+da linguagem está em [`docs/especificacao_fluxo.pdf`](docs/especificacao_fluxo.pdf).
 
 O compilador faz a análise léxica e sintática com o ANTLR, a análise semântica em Python e
 traduz o programa para Jasmin, o assembly da máquina virtual Java. O Jasmin monta os arquivos
@@ -212,20 +212,6 @@ comentário antes das instruções que ele gerou.
 O `iconst_0 / ireturn` no fim de `f_dobro` é um retorno padrão que o gerador coloca em toda
 receita. Ele nunca é executado (a análise semântica garante que todo caminho tem `devolve`),
 mas deixa o método sempre bem formado para a JVM.
-
-## Testes
-
-O script `testar.py` compila todos os programas de `exemplos/` e `testes/`, roda os que
-compilam (com o `.entrada`, quando existe) e compara o resultado com o `.esperado`:
-
-```
-.venv\Scripts\python testar.py
-```
-
-A pasta `testes/` tem casos que não estão nos exemplos: erros de execução (divisão por zero,
-índice fora da lista, entrada inválida ou que acabou), nomes com acento, moldes dentro de
-moldes, passo negativo, sombreamento de variáveis, funções nativas e mais alguns erros de
-compilação.
 
 ## Como o compilador funciona
 
