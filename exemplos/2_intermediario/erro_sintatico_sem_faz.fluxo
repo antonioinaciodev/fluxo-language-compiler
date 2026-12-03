@@ -1,0 +1,10 @@
+~ Exemplo intermediário (erro sintático): falta o 'faz' depois da condição.
+receita principal()
+    nota: real
+    entrada -> nota
+    quando nota >= 7
+        "aprovado" -> saida
+    senao faz
+        "reprovado" -> saida
+    fim
+fim

@@ -1,0 +1,11 @@
+~ Exemplo avançado (erro semântico): 'resultado' é local da receita 'quadrado'
+~ e não existe dentro de 'principal'.
+receita quadrado(n: inteiro) dá inteiro
+    resultado: inteiro vale n * n
+    devolve resultado
+fim
+
+receita principal()
+    quadrado(4) -> saida
+    resultado -> saida
+fim

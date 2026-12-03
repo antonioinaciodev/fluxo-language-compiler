@@ -1,0 +1,10 @@
+~ Exemplo intermediário (erro semântico): uma constante não pode receber valor.
+fixo LIMITE: inteiro vale 10
+
+receita principal()
+    ciclo i de 1 ate LIMITE faz
+        quando i = 5 faz
+            20 -> LIMITE
+        fim
+    fim
+fim

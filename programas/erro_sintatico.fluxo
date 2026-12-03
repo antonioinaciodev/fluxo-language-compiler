@@ -1,0 +1,6 @@
+receita principal()
+    idade: inteiro vale 20
+    quando idade >= 18
+        "maior de idade" -> saida
+    fim
+fim

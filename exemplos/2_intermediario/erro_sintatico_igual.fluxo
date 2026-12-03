@@ -1,0 +1,8 @@
+~ Exemplo intermediário (erro sintático): '=' compara; a atribuição usa '->'.
+receita principal()
+    soma: inteiro
+    ciclo i de 1 ate 10 faz
+        soma = soma + i
+    fim
+    soma -> saida
+fim

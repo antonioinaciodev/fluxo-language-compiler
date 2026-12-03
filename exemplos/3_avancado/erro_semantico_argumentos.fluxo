@@ -1,0 +1,8 @@
+~ Exemplo avançado (erro semântico): chamada com número errado de argumentos.
+receita media(a: real, b: real) dá real
+    devolve (a + b) / 2
+fim
+
+receita principal()
+    media(7.5, 8.0, 9.0) -> saida
+fim

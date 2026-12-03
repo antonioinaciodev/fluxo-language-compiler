@@ -1,0 +1,8 @@
+~ Exemplo intermediário (erro semântico): a condição precisa ser logico.
+receita principal()
+    n: inteiro
+    entrada -> n
+    ciclo enquanto n faz
+        n - 1 -> n
+    fim
+fim

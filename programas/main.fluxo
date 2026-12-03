@@ -1,0 +1,5 @@
+receita principal()
+    a: inteiro vale 3
+    b: inteiro vale 4
+    a + b * 2 -> saida
+fim

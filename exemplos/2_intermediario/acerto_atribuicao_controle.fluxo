@@ -1,0 +1,67 @@
+~ Exemplo intermediário (acerto): atribuições e controle de fluxo com
+~ condicional (quando / senao quando / senao) e as três formas de ciclo.
+
+receita principal()
+    n: inteiro
+    soma: inteiro vale 0
+    pares: inteiro
+    numeros: lista de 10 inteiro
+
+    ~ lê a quantidade e os números (no máximo 10)
+    entrada -> n
+    quando n > 10 faz
+        10 -> n
+    fim
+    ciclo i de 0 ate n - 1 faz
+        entrada -> numeros[i]
+    fim
+
+    ~ atribuições: o valor flui da esquerda para a direita
+    ciclo i de 0 ate n - 1 faz
+        soma + numeros[i] -> soma
+        quando numeros[i] % 2 = 0 faz
+            pares + 1 -> pares
+        fim
+    fim
+    "soma: " & soma -> saida
+    "pares: " & pares -> saida
+
+    ~ condicional com vários ramos
+    media: real vale soma / n
+    quando media >= 7 faz
+        "média " & media & ": alta" -> saida
+    senao quando media >= 4 faz
+        "média " & media & ": média" -> saida
+    senao faz
+        "média " & media & ": baixa" -> saida
+    fim
+
+    ~ ciclo com passo negativo (contagem regressiva)
+    linha: texto
+    ciclo i de 10 ate 0 passo -2 faz
+        linha & i & " " -> linha
+    fim
+    linha -> saida
+
+    ~ ciclo enquanto: quantas vezes dá para dividir por 2
+    x: inteiro vale soma
+    divisoes: inteiro
+    ciclo enquanto x > 1 faz
+        x // 2 -> x
+        divisoes + 1 -> divisoes
+    fim
+    "divisões por 2 até chegar a 1: " & divisoes -> saida
+
+    ~ ciclo cada, com continua (pula negativos) e interrompe (para no zero)
+    positivos: inteiro
+    ciclo cada v em numeros faz
+        quando v = 0 faz
+            interrompe
+        fim
+        quando v < 0 faz
+            continua
+        fim
+        positivos + 1 -> positivos
+    fim
+    "positivos antes do primeiro zero: " & positivos -> saida
+fim

@@ -1,0 +1,1 @@
+Erro sintático na linha 5: esperado '->' (a atribuição é escrita 'valor -> alvo'; o sinal '=' só compara)

@@ -1,0 +1,1 @@
+Erro semântico na linha 3: a receita 'metade' devolve inteiro, mas o valor é do tipo real; use para_inteiro

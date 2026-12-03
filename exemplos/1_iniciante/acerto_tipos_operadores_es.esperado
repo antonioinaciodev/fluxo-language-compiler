@@ -1,0 +1,39 @@
+Olá, Ana!
+a + b = 10
+a - b = 4
+a * b = 21
+a / b = 2.3333333
+a // b = 2
+a % b = 1
+a ^ b = 343
+a + r = 9.5
+-a = -7
++b = 3
+-2 ^ 2 = -4
+2 ^ 3 ^ 2 = 512
+1 + 2 * 3 = 7
+(1 + 2) * 3 = 9
+a > b: verdadeiro
+a < b: falso
+a >= 7: verdadeiro
+a <= 6: falso
+a = 7: verdadeiro
+a /= 7: falso
+nome = "Ana": verdadeiro
+nao ativo: verdadeiro
+ativo e a > 5: falso
+falso ou b = 3: verdadeiro
+nao a > 3 e b = 3: falso
+matriz[1][1] = 3
+soma das notas = 27.5
+tamanho(notas) = 3
+ponto = (1.5, -2.0)
+raiz(16) = 4.0
+absoluto(-4) = 4
+maior(a, r) = 7.0
+menor(a, b) = 3
+para_inteiro(9.99) = 9
+para_real(a) = 7.0
+para_inteiro("42") + 1 = 43
+tamanho(nome) = 3
+falso

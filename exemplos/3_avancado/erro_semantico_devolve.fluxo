@@ -1,0 +1,8 @@
+~ Exemplo avançado (erro semântico): a receita diz que dá inteiro, mas devolve real.
+receita metade(n: inteiro) dá inteiro
+    devolve n / 2
+fim
+
+receita principal()
+    metade(9) -> saida
+fim

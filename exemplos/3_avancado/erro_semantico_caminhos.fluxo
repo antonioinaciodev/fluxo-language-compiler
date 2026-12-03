@@ -1,0 +1,12 @@
+~ Exemplo avançado (erro semântico): sem 'senao', nem todo caminho devolve valor.
+receita sinal(n: inteiro) dá texto
+    quando n > 0 faz
+        devolve "positivo"
+    senao quando n < 0 faz
+        devolve "negativo"
+    fim
+fim
+
+receita principal()
+    sinal(0) -> saida
+fim

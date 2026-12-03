@@ -1,0 +1,6 @@
+~ Exemplo iniciante (erro semântico): multiplicação não se aplica a texto.
+receita principal()
+    nome: texto
+    entrada -> nome
+    nome * 2 -> saida
+fim

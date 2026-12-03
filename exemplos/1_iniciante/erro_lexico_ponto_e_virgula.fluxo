@@ -1,0 +1,7 @@
+~ Exemplo iniciante (erro léxico): ponto e vírgula não existe em Fluxo;
+~ o fim da linha já termina o comando.
+receita principal()
+    idade: inteiro
+    entrada -> idade
+    "idade: " & idade -> saida;
+fim

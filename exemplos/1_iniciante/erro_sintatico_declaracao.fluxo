@@ -1,0 +1,7 @@
+~ Exemplo iniciante (erro sintático): declaração no estilo de C.
+~ Em Fluxo o nome vem primeiro e o tipo depois dos dois-pontos: preco: real
+receita principal()
+    nome: texto
+    real preco
+    entrada -> nome
+fim

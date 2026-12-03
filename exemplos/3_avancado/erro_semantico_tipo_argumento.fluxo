@@ -1,0 +1,14 @@
+~ Exemplo avançado (erro semântico): lista de inteiro passada onde a receita
+~ espera lista de real (listas vão por referência, então o tipo tem de ser igual).
+receita soma(v: lista de real) dá real
+    total: real
+    ciclo cada x em v faz
+        total + x -> total
+    fim
+    devolve total
+fim
+
+receita principal()
+    idades: lista de 3 inteiro
+    soma(idades) -> saida
+fim

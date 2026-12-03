@@ -1,0 +1,5 @@
+receita principal()
+    preco: real vale 9.5
+    quantidade: inteiro vale 3
+    preco * quantidade -> saida;
+fim

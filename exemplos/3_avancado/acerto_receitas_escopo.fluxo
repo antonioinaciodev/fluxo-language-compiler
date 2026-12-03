@@ -1,0 +1,120 @@
+~ Exemplo avançado (acerto): receitas com tipos básicos e derivados,
+~ variáveis globais e locais, constantes globais e locais e recursão.
+
+fixo QTD: inteiro vale 3                ~ constante global
+fixo MEDIA_MIN: real vale 7.0
+
+molde Aluno tem
+    nome: texto
+    notas: lista de 2 real
+fim
+
+turma: lista de QTD Aluno               ~ variável global (lista de moldes)
+chamadas: inteiro                       ~ variável global, começa em 0
+
+~ tipo básico entrando e saindo; altera uma variável global
+receita fat(n: inteiro) dá inteiro
+    chamadas + 1 -> chamadas
+    quando n <= 1 faz
+        devolve 1
+    fim
+    devolve n * fat(n - 1)
+fim
+
+~ recursão dupla
+receita fib(n: inteiro) dá inteiro
+    quando n < 2 faz
+        devolve n
+    fim
+    devolve fib(n - 1) + fib(n - 2)
+fim
+
+~ molde como parâmetro (passado por referência)
+receita media_aluno(a: Aluno) dá real
+    devolve (a.notas[0] + a.notas[1]) / 2
+fim
+
+~ texto como retorno, usando uma constante global
+receita situacao(m: real) dá texto
+    quando m >= MEDIA_MIN faz
+        devolve "aprovado"
+    senao quando m >= 4 faz
+        devolve "recuperação"
+    senao faz
+        devolve "reprovado"
+    fim
+fim
+
+~ lista sem tamanho no parâmetro: aceita lista de qualquer tamanho
+receita maior_valor(v: lista de real) dá real
+    m: real vale v[0]                   ~ variável local
+    ciclo cada x em v faz
+        quando x > m faz
+            x -> m
+        fim
+    fim
+    devolve m
+fim
+
+~ procedimento (sem 'dá') que altera a lista recebida por referência
+receita dobrar(v: lista de real)
+    ciclo i de 0 ate tamanho(v) - 1 faz
+        v[i] * 2 -> v[i]
+    fim
+fim
+
+~ logico como retorno
+receita eh_primo(n: inteiro) dá logico
+    quando n < 2 faz
+        devolve falso
+    fim
+    d: inteiro vale 2
+    ciclo enquanto d * d <= n faz
+        quando n % d = 0 faz
+            devolve falso
+        fim
+        d + 1 -> d
+    fim
+    devolve verdadeiro
+fim
+
+receita principal()
+    fixo LIMITE: inteiro vale QTD * 2   ~ constante local
+    total: real                         ~ variável local
+
+    ~ preenche a turma (global) lendo da entrada
+    ciclo i de 0 ate QTD - 1 faz
+        entrada -> turma[i].nome
+        entrada -> turma[i].notas[0]
+        entrada -> turma[i].notas[1]
+    fim
+
+    ciclo cada a em turma faz
+        m: real vale media_aluno(a)     ~ local do bloco do ciclo
+        a.nome & ": " & m & " (" & situacao(m) & ")" -> saida
+        total + m -> total
+    fim
+    "média da turma: " & total / QTD -> saida
+
+    ~ listas como argumento
+    medias: lista de QTD real
+    ciclo i de 0 ate QTD - 1 faz
+        media_aluno(turma[i]) -> medias[i]
+    fim
+    "maior média: " & maior_valor(medias) -> saida
+    dobrar(medias)
+    "maior média dobrada: " & maior_valor(medias) -> saida
+
+    ~ recursão e global alterada pelas chamadas
+    "fatorial de " & LIMITE & ": " & fat(LIMITE) -> saida
+    "chamadas de fat: " & chamadas -> saida
+    "fib(15): " & fib(15) -> saida
+
+    primos: texto
+    ciclo n de 1 ate 20 faz
+        quando eh_primo(n) faz
+            primos & n & " " -> primos
+        fim
+    fim
+    "primos até 20: " & primos -> saida
+fim

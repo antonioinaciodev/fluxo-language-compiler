@@ -1,0 +1,4 @@
+~ Exemplo avançado (erro semântico): todo programa precisa da receita principal().
+receita ola()
+    "olá" -> saida
+fim

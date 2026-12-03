@@ -1,0 +1,6 @@
+receita principal()
+    nome: texto vale "Ana"
+    idade: inteiro
+    nome -> idade
+    idade -> saida
+fim

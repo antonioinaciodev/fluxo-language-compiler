@@ -1,0 +1,88 @@
+~ Exemplo iniciante (acerto): declarações, tipos básicos e derivados,
+~ todos os operadores, entrada e saída.
+
+molde Ponto tem
+    x: real
+    y: real
+fim
+
+receita principal()
+    ~ tipos básicos
+    a: inteiro
+    b: inteiro vale 3
+    r: real vale 2.5
+    nome: texto
+    ativo: logico vale verdadeiro
+
+    ~ tipos derivados: lista, matriz (lista de listas) e molde
+    notas: lista de 3 real
+    matriz: lista de 2 lista de 2 inteiro
+    p: Ponto
+
+    ~ entrada: cada valor é lido e convertido para o tipo do alvo
+    entrada -> nome
+    entrada -> a
+    entrada -> notas[0]
+    entrada -> notas[1]
+    entrada -> notas[2]
+    entrada -> p.x
+    entrada -> p.y
+    entrada -> ativo
+
+    ~ saída
+    "Olá, " & nome & "!" -> saida
+
+    ~ aritméticos binários
+    "a + b = " & a + b -> saida
+    "a - b = " & a - b -> saida
+    "a * b = " & a * b -> saida
+    "a / b = " & a / b -> saida
+    "a // b = " & a // b -> saida
+    "a % b = " & a % b -> saida
+    "a ^ b = " & a ^ b -> saida
+    "a + r = " & a + r -> saida
+
+    ~ aritméticos unários e precedência
+    "-a = " & -a -> saida
+    "+b = " & +b -> saida
+    "-2 ^ 2 = " & -2 ^ 2 -> saida
+    "2 ^ 3 ^ 2 = " & 2 ^ 3 ^ 2 -> saida
+    "1 + 2 * 3 = " & 1 + 2 * 3 -> saida
+    "(1 + 2) * 3 = " & (1 + 2) * 3 -> saida
+
+    ~ relacionais e igualdade (o & tem precedência maior que as comparações,
+    ~ por isso a comparação vai entre parênteses)
+    "a > b: " & (a > b) -> saida
+    "a < b: " & (a < b) -> saida
+    "a >= 7: " & (a >= 7) -> saida
+    "a <= 6: " & (a <= 6) -> saida
+    "a = 7: " & (a = 7) -> saida
+    "a /= 7: " & (a /= 7) -> saida
+    "nome = \"Ana\": " & (nome = "Ana") -> saida
+
+    ~ lógicos (nao, e, ou)
+    "nao ativo: " & (nao ativo) -> saida
+    "ativo e a > 5: " & (ativo e a > 5) -> saida
+    "falso ou b = 3: " & (falso ou b = 3) -> saida
+    "nao a > 3 e b = 3: " & (nao a > 3 e b = 3) -> saida
+
+    ~ listas, matriz e molde
+    1 -> matriz[0][0]
+    2 -> matriz[0][1]
+    matriz[0][0] + matriz[0][1] -> matriz[1][1]
+    "matriz[1][1] = " & matriz[1][1] -> saida
+    "soma das notas = " & notas[0] + notas[1] + notas[2] -> saida
+    "tamanho(notas) = " & tamanho(notas) -> saida
+    "ponto = (" & p.x & ", " & p.y & ")" -> saida
+
+    ~ funções nativas
+    "raiz(16) = " & raiz(16) -> saida
+    "absoluto(-4) = " & absoluto(-4) -> saida
+    "maior(a, r) = " & maior(a, r) -> saida
+    "menor(a, b) = " & menor(a, b) -> saida
+    "para_inteiro(9.99) = " & para_inteiro(9.99) -> saida
+    "para_real(a) = " & para_real(a) -> saida
+    "para_inteiro(\"42\") + 1 = " & para_inteiro("42") + 1 -> saida
+    "tamanho(nome) = " & tamanho(nome) -> saida
+    para_texto(ativo) -> saida
+fim

@@ -1,0 +1,8 @@
+~ Exemplo iniciante (erro semântico): índice fora dos limites da lista.
+~ Uma lista de 3 posições vai do índice 0 ao 2.
+receita principal()
+    notas: lista de 3 real
+    entrada -> notas[0]
+    entrada -> notas[1]
+    entrada -> notas[3]
+fim

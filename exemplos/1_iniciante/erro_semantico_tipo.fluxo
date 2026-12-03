@@ -1,0 +1,7 @@
+~ Exemplo iniciante (erro semântico): texto atribuído a uma variável inteira.
+receita principal()
+    idade: inteiro
+    nome: texto vale "Ana"
+    "vinte" -> idade
+    nome & " tem " & idade & " anos" -> saida
+fim

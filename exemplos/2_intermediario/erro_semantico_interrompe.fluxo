@@ -1,0 +1,9 @@
+~ Exemplo intermediário (erro semântico): 'interrompe' só existe dentro de um ciclo.
+receita principal()
+    x: inteiro
+    entrada -> x
+    quando x < 0 faz
+        interrompe
+    fim
+    x -> saida
+fim
